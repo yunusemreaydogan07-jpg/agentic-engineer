@@ -62,6 +62,14 @@ Her ders `learn/<faz>/<NN-konu>/` altında:
 - Oturum başında: `PROGRESS.md`, `ROADMAP.md` oku.
 - Oturum sonunda: `PROGRESS.md`'yi güncelle (nerede kalındı, zayıf noktalar, skorlar,
   sonraki adım) ve gerekirse `GLOSSARY.md`'yi.
+- **İlerleme her zaman `main`'e ulaşmalı.** Kullanıcı bunun için kalıcı izin verdi.
+  Oturum sonunda (ve her anlamlı ilerlemeden sonra) çalıştığın branch'teki commit'leri
+  `main`'e aktar:
+  `git fetch origin main && git merge --no-edit origin/main`, ardından
+  `git push origin HEAD:main`. Ayrıca çalıştığın branch'e de push'la. Bir çakışma olursa
+  çöz; çözemiyorsan kullanıcıya sor. Asla force-push yapma.
+- Oturum başında, çalıştığın branch `main`'in gerisindeyse önce `origin/main`'i merge'le.
+  Böylece önceki oturumların ilerlemesi kaybolmaz.
 
 ## Repo haritası
 
