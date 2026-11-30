@@ -7,6 +7,7 @@ fintech mimarisini ve kavramlarını öğrenme programı.
 - Yol haritası: [`ROADMAP.md`](ROADMAP.md)
 - İlerleme: [`PROGRESS.md`](PROGRESS.md)
 - Kavram sözlüğü: [`GLOSSARY.md`](GLOSSARY.md)
+- Kaynaklar (kitap, video, demo): [`RESOURCES.md`](RESOURCES.md)
 
 ## Nasıl kullanılır
 
